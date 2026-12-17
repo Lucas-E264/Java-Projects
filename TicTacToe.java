@@ -103,7 +103,7 @@ public class TicTacToe
                 winLossTie = "You Lose!";
                 break;
             }
-            if(gameBoard[0][0] == 'O' && gameBoard[1][1] == 'O' && gameBoard[2][0] == 'O')
+            if(gameBoard[0][0] == 'O' && gameBoard[1][1] == 'O' && gameBoard[2][2] == 'O')
             {
                 winLossTie = "You Lose!";
                 break;
